@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Productos · API REST Demo</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="panel">
+      <div class="panel-header">
+        <h1>Productos</h1>
+        <p class="subtitle">GET /api/v1/productos</p>
+      </div>
+
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Nombre</th>
+            <th>Precio</th>
+          </tr>
+        </thead>
+        <tbody id="tabla-productos"></tbody>
+      </table>
+
+      <div class="actions">
+        <button class="btn" id="btn-detalle" disabled>Ver detalle (/:id)</button>
+        <button class="btn secondary" id="btn-volver">Volver</button>
+      </div>
+
+      <pre class="detail-panel" id="panel-detalle"></pre>
+
+      <p class="footer-note">Formato de salida: { ok: true, data: [...] }</p>
+    </div>
+  </div>
+
+  <script src="js/productos.js"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Usuarios · API REST Demo</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="panel">
+      <div class="panel-header">
+        <h1>Usuarios</h1>
+        <p class="subtitle">GET /api/v1/usuarios</p>
+      </div>
+
+      <div class="filter-bar">
+        <input type="text" id="filtro-nombre" placeholder="Buscar por nombre..." />
+        <button class="btn secondary" id="btn-filtrar">Filtrar</button>
+      </div>
+
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Nombre</th>
+          </tr>
+        </thead>
+        <tbody id="tabla-usuarios"></tbody>
+      </table>
+
+      <div class="actions">
+        <button class="btn" id="btn-detalle" disabled>Ver detalle (/:id)</button>
+        <button class="btn secondary" id="btn-volver">Volver</button>
+      </div>
+
+      <pre class="detail-panel" id="panel-detalle"></pre>
+
+      <p class="footer-note">Estado esperado: 200 OK · Si :id no existe → 404 Not Found</p>
+    </div>
+  </div>
+
+  <script src="js/usuarios.js"></script>
+</body>
+</html>
